@@ -1,0 +1,89 @@
+# Gradle
+.gradle/
+build/
+dist/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.classpath
+.project
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+bin/
+.metadata/
+.recommenders/
+local.properties
+
+# IntelliJ
+out/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+.classpath
+
+# Database
+db/*.lck
+db/*.log
+db/*.properties
+db/*.script
+db/*.tmp
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.asc
+pom.xml.releaseBackup
+
+# Node (if using any npm tools)
+node_modules/
+npm-debug.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle wrapper (optional - include if you want to version it)
+# gradle/wrapper/gradle-wrapper.jar
+# gradle/wrapper/gradle-wrapper.properties
+
+# JPackage output
+jpackage/

@@ -1,0 +1,173 @@
+/* JavaFX CSS - Application Stylesheet */
+
+/*
+ * WAŻNE !!!!!
+ * Możesz nazywać te elementy dosłownie po imieniu np.
+ * 
+ * Dla Hbox => Hbox { <css styles> }
+ */
+
+
+/* Root styling */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 12.0;
+}
+
+/* BorderPane - Add padding so elements don't touch borders */
+BorderPane {
+    -fx-padding: 5.0;
+    -fx-border-color: #909090;
+    -fx-border-width: 2.5;
+}
+
+/* Hbox styles */
+HBox {
+	-fx-spacing: 5.0;
+	-fx-alignment: center;
+}
+
+
+/* VBox - Main container for top section */
+#mainVbox {
+	-fx-padding: 5.0 5.0 25.0 5.0;
+    -fx-spacing: 5.0 ;
+    -fx-border-color: #E0E0E0;
+    -fx-border-width: 0.0 0.0 1.0 0.0;
+    -fx-background-color: #FAFAFA;
+    
+}
+
+#controlTopPanel {
+	-fx-spacing: 5.0;
+    -fx-alignment: center-left; 
+}
+
+.control-panel-spacer {
+	-fx-pref-width: 50.0; 
+}
+
+
+/* GridPane - Grid layout container */
+.grid-pane {
+    -fx-padding: 8.0;
+    -fx-hgap: 10.0;
+    -fx-vgap: 10.0;
+    -fx-alignment: center;
+}
+
+
+/* TableView styling */
+.table-view {
+    -fx-border-color: #D3D3D3;
+}
+
+.table-column {
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 5.0;
+}
+
+.table-row-cell {
+    -fx-background-color: #F5F5F5;
+    -fx-background-insets: 0.0, 0.0 0.0 1.0 0.0;
+    -fx-text-fill: black;
+    -fx-border-width: 1.0 1.0 0.0 0.0;
+    -fx-border-color: #DBD7D2;
+    -fx-table-cell-border-color: transparent;
+    -fx-padding: 5.0;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #EAE9E8;
+}
+
+.table-view:focused .table-row-cell:filled:focused:selected {
+    -fx-background-color: -fx-focus-color, -fx-cell-focus-inner-border, -fx-selection-bar;
+    -fx-background-insets: 0.0, 1.0, 2.0;
+    -fx-background: -fx-accent;
+    -fx-text-fill: -fx-selection-bar-text;
+}
+
+/* Button styling */
+.button {
+    -fx-padding: 8.0 15.0;
+    -fx-font-size: 12.0;
+    -fx-min-width: 70.0;
+    -fx-background-color: #E8E8E8;
+    -fx-border-color: #B0B0B0;
+    -fx-border-width: 1.0;
+    -fx-border-radius: 3.0;
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    
+    
+}
+
+.button:hover {
+    -fx-background-color: #D0D0D0;
+}
+
+.button:pressed {
+    -fx-background-color: #B8B8B8;
+}
+
+.nav-button {
+	-fx-max-width: 50.0;
+}
+
+/* TextField styling */
+.text-field {
+    -fx-padding: 6.0 8.0;
+    -fx-font-size: 12.0;
+    -fx-border-color: #B0B0B0;
+    -fx-border-width: 1.0;
+    -fx-border-radius: 3.0;
+    -fx-text-fill: #333333;
+    -fx-control-inner-background: #FFFFFF;
+}
+
+.text-field:focused {
+    -fx-border-color: #4A90E2;
+    -fx-border-width: 2.0;
+}
+
+/* Label styling */
+.label {
+    -fx-padding: 5.0 10.0;
+    -fx-font-size: 12.0;
+    -fx-text-fill: #333333;
+    
+}
+
+.myLabel {
+	-fx-alignment: center;
+}
+
+/* ChoiceBox styling */
+.choice-box {
+    
+    -fx-border-color: #B0B0B0;
+    -fx-border-width: 1.0;
+    -fx-border-radius: 3.0;
+}
+
+/* Separator line styling */
+.separator {
+    -fx-padding: 5.0;
+}
+
+/* fx:ids for all the props */
+
+#cbPageSizes {}
+#tblProjekt {}
+#colId {}
+#colNazwa {}
+#colOpis {}
+#colDataCzasUtworzenia {}
+#colDataOddania {}
+#txtSzukaj {}
+#btnDalej {}
+#btnWstecz {}
+#btnPierwsza {}
+#btnOstatnia {}
